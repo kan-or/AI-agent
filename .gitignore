@@ -1,4 +1,11 @@
+# Dữ liệu cá nhân và khóa bí mật: KHÔNG đưa lên GitHub
+expenses.db
+*.db
+.env
+*.key
+
+# Python
 __pycache__/
 *.pyc
-expenses.db
-.env
+.venv/
+venv/
